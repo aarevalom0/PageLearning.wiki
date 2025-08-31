@@ -2,7 +2,7 @@ A partir del prototipo navegable realizado en Figma y del
 
 | Criterio     | Categoría                          | Guía                                           | Observación |
 |--------------|------------------------------------|------------------------------------------------|-------------|
-| 1. Perceptible | 1.1 Alternativas textuales         | 1.1.1 Contenido no textual                     |             |
+| 1. Perceptible | 1.1 Alternativas textuales         | 1.1.1 Contenido no textual                     | La página principal muestra íconos e imágenes. De igual forma se incluyen textos que describen la función (ej. "Buscar", "Unise ahora") |
 |              | 1.2 Medios basados en el tiempo     | 1.2.1 Contenido en audio y video (pregrabado)  | La página principal no contiene videos o audios pregrabados. Por lo que no aplica. |
 |              |                                    | 1.2.2 Subtítulos                               | La página principal no contiene videos o audios pregrabados. Por lo que no aplica.|
 |              |                                    | 1.2.3 Descripción de audio o medio alternativo | La página principal no contiene videos o audios pregrabados. Por lo que no aplica. |
@@ -28,16 +28,16 @@ A partir del prototipo navegable realizado en Figma y del
 |              | 2.2 Tiempo suficiente              | 2.2.1 Tiempo ajustable                         | La página principal no aplica animaciones, ni límite de tiempo. |
 |              |                                    | 2.2.2 Pausar, parar, ocultar                   | La página principal no tiene animaciones o límite de tiempo. |
 |              | 2.3 Convulsiones y reacciones físicas | 2.3.1 Tres parpadeos o menos                 | La página principal no tiene animaciones |
-|              | 2.4 Navegable                      | 2.4 Navegable                                  |             |
-|              |                                    | 2.4.1 Obviar bloques de contenido              |             |
-|              |                                    | 2.4.2 Títulos de páginas                       |             |
-|              |                                    | 2.4.3 Orden del foco                           |             |
-|              |                                    | 2.4.4 Propósito del link                       |             |
-|              |                                    | 2.4.5 Múltiples vías                           |             |
-|              |                                    | 2.4.6 Encabezados y etiquetas                  |             |
-|              |                                    | 2.4.7 Foco visible                             |             |
-|              | 2.5 Modalidades de entrada         | 2.5.1 Gestos del puntero                       |             |
-|              |                                    | 2.5.2 Cancelación del puntero                  |             |
+|              | 2.4 Navegable                      | 2.4 Navegable                                  | La página principal es navegable y permite interactuar con el resto de bloques de contenido. De igual forma, mediante la barra de navegacion y el Footer se logra interactuar entre los diferentes componentes de la misma.  |
+|              |                                    | 2.4.1 Obviar bloques de contenido              | La página principal es navegable y permite interactuar con el resto de bloques de contenido. |
+|              |                                    | 2.4.2 Títulos de páginas                       |La página principal cuenta con situlos en las subsecciones. Se recomienda un titulo principal con relacion a Lectorium. |
+|              |                                    | 2.4.3 Orden del foco                           | La página principal mantiene un orden lógico: pestañas, posibles libros, avance de lectura de libros seleccionados por el usuario y eventos destacados.  |
+|              |                                    | 2.4.4 Propósito del link                       |La página principal cuenta con nombres adecuados que permiten describir hacia donde se dirige el link (ej.: barra de navegación). |
+|              |                                    | 2.4.5 Múltiples vías                           | La página principal tiene barra de navegación superior, lateral derecho, footer y buscador. |
+|              |                                    | 2.4.6 Encabezados y etiquetas                  | La página principal presenta una organización semántica entre encabezados y etiquetas adecuado. |
+|              |                                    | 2.4.7 Foco visible                             | La página principal debera implementar bordes o resaltados en los botones y elementos interactivos. |
+|              | 2.5 Modalidades de entrada         | 2.5.1 Gestos del puntero                       | La página principal no presenta gestos complejos. |
+|              |                                    | 2.5.2 Cancelación del puntero                  |La página principal debera incluir una opción para cancela la unión a un evento destacado. |
 |              |                                    | 2.5.3 Etiquetas en el nombre                   |             |
 |              |                                    | 2.5.4 Actuación con movimiento                 |             |
 | 3. Entendible | 3.1 Leíble                         | 3.1.1 Idioma de la página                      |             |
