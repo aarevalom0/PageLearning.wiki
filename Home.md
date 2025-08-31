@@ -1,4 +1,5 @@
-A partir del prototipo navegable realizado en Figma y del 
+Se realizó el análisis  de los criterios de accesibilidad web establecidos por las Pautas de Accesibilidad para el Contenido Web (WCAG) a partir del mockup y el prototipo en (figma)[https://www.figma.com/proto/7lcuXjW3I90hjNTOY3nyaO/Mockup-Web?node-id=28-1978&t=PBnnY3w9PJiYde7e-1&scaling=scale-down&content-scaling=fixed&page-id=3%3A1046&starting-point-node-id=28%3A1978]. Se revisaron los cuatro principios fundamentales de accesibilidad: Perceptible, Operable, Entendible y Robusto, verificando en cada caso aspectos como el uso de texto alternativo, contraste de color, navegación por teclado, organización semántica, consistencia visual, soporte para distintos idiomas y compatibilidad con tecnologías asistivas.
+Al ser un prototipo, muchos de los hallazgos corresponden a recomendaciones para la implementación, más que a problemas visibles en el diseño. Esto permite anticipar ajustes clave antes de llevar el mockup a desarrollo.
 
 | Criterio     | Categoría                          | Guía                                           | Observación |
 |--------------|------------------------------------|------------------------------------------------|-------------|
@@ -37,20 +38,21 @@ A partir del prototipo navegable realizado en Figma y del
 |              |                                    | 2.4.6 Encabezados y etiquetas                  | La página principal presenta una organización semántica entre encabezados y etiquetas adecuado. |
 |              |                                    | 2.4.7 Foco visible                             | La página principal debera implementar bordes o resaltados en los botones y elementos interactivos. |
 |              | 2.5 Modalidades de entrada         | 2.5.1 Gestos del puntero                       | La página principal no presenta gestos complejos. |
-|              |                                    | 2.5.2 Cancelación del puntero                  |La página principal debera incluir una opción para cancela la unión a un evento destacado. |
-|              |                                    | 2.5.3 Etiquetas en el nombre                   |             |
-|              |                                    | 2.5.4 Actuación con movimiento                 |             |
-| 3. Entendible | 3.1 Leíble                         | 3.1.1 Idioma de la página                      |             |
-|              |                                    | 3.1.2 Idioma de las partes                     |             |
-|              | 3.2 Predecible                     | 3.2.1 Al recibir el foco                       |             |
-|              |                                    | 3.2.2 Al recibir una entrada                   |             |
-|              |                                    | 3.2.3 Navegación consistente                   |             |
-|              |                                    | 3.2.4 Identificación consistente               |             |
-|              | 3.3 Asistencia de entrada          | 3.3.1 Identificación del error                 |             |
-|              |                                    | 3.3.2 Etiquetas o instrucciones                |             |
-|              |                                    | 3.3.3 Sugerencia de errores                    |             |
-|              |                                    | 3.3.4 Prevención de errores                    |             |
-| 4. Robusto   | 4.1 Compatible                     | 4.1.1 Parsing                                  |             |
-|              |                                    | 4.1.2 Nombre, rol, valor                       |             |
-|              |                                    | 4.1.3 Mensajes de estado                       |             |
+|              |                                    | 2.5.2 Cancelación del puntero                  |La página principal debera incluir una opción para cancelar la unión a un evento destacado. |
+|              |                                    | 2.5.3 Etiquetas en el nombre                   |Se deben implementar etiquetas accesibles  (ej. aria-label="Home"). |
+|              |                                    | 2.5.4 Actuación con movimiento                 |La página principal no depende del movimiento del dispositvo.|
+| 3. Entendible | 3.1 Leíble                         | 3.1.1 Idioma de la página                      |La página principal tiene definido el atributo lang="es". De igual forma, permite de forma dinamica realizar el cambio de idioma. |
+|              |                                    | 3.1.2 Idioma de las partes                     |La página principal tiene definido el atributo lang="es". Sin embargo, mediante el botón EN/ES debe implementar etiquetas adecuadas para el cambio de idioma. |
+|              | 3.2 Predecible                     | 3.2.1 Al recibir el foco                       |La página principal no realiza o activa acciones inesperadas al enfocar una seccion o libro especifico.|
+|              |                                    | 3.2.2 Al recibir una entrada                   |La página principal solo funciona cuando se confirma la accion mediante el botón o enter. (ej.: buscar funciona con enter, en evento destacado "Unirse ahora" solo funciona mediante el botón) |
+|              |                                    | 3.2.3 Navegación consistente                   |La barra de navegación y el menú lateral se encuentran presentes en toda la página.|
+|              |                                    | 3.2.4 Identificación consistente               | La página principal tiene íconos y botones de apariencia coherente. |
+|              | 3.3 Asistencia de entrada          | 3.3.1 Identificación del error                 | La página principal debera notificar cuando el buscador no encuentre resultados o si en el evento destacado no se puede unir.  |
+|              |                                    | 3.3.2 Etiquetas o instrucciones                | La página principal en los botones (Ej.: "Unirse ahora"), linkes y formularios (Ej.:"Buscar") debera implementar etiquetas visibles y asociadas a los inputs o funcionalidad. |
+|              |                                    | 3.3.3 Sugerencia de errores                    | La página principal, en la función de buscador debera sugerir correciones.|
+|              |                                    | 3.3.4 Prevención de errores                    | La página principal, en la función de "Unirse ahora" debera confirmar la acción del usuario.  |
+| 4. Robusto   | 4.1 Compatible                     | 4.1.1 Parsing                                  |El HTML debera estar bien estructurado, minimizando errores en el mismo. |
+|              |                                    | 4.1.2 Nombre, rol, valor                       |La página principal, debera implementar en cada botón, ícono y enlace atributos accesibles. |
+|              |                                    | 4.1.3 Mensajes de estado                       |La página principal, mostrara estados, alertas y avisos en sus principales funcionalidades como busqueda, chatbot y unirse ahora de eventos destacados. |
 
+Como conclusión, la página principal tiene un diseño sólido accesible con una organización clara de las secciones y contenidos priorizando una jerarquía semantica clara e identificable con un contraste adecuado de colores. Se identifican puntos de mejora o recomendaciones como asegurar el uso de atributos accesibles, roles semánticos, etiquetas en los inputs y formularios y la gestión de mensajes de error y retroalimentación en interacciones (ej. buscador, unirse a eventos). En general, el mockup cumple gran parte de los principios de accesibilidad contenidos en el WCAG pero es fundamental garantizar la aplicación de las recomendaciones para dar cumplimeinto a todos los requerimientos WCAG.
